@@ -7,8 +7,6 @@ tags: javascript, bind, apply, call, this-keyword
 
 ---
 
----
-
 If you have been working with JavaScript for a while, you’ve likely bumped into the `this` keyword. It’s powerful, but it can be slippery. Sometimes `this` doesn’t refer to what you think it does.
 
 This is where **Call**, **Apply**, and **Bind** come to the rescue. These three methods allow you to explicitly determine what `this` refers to, giving you full control over the execution context of your functions.
@@ -117,6 +115,10 @@ greetSarah.call(person1, "Yo", "!");
 
 ## Summary
 
-<table><tbody><tr><td colspan="1" rowspan="1"><p><strong>Method</strong></p></td><td colspan="1" rowspan="1"><p><strong>Execution</strong></p></td><td colspan="1" rowspan="1"><p><strong>Arguments</strong></p></td><td colspan="1" rowspan="1"><p><strong>Usage</strong></p></td></tr><tr><td colspan="1" rowspan="1"><p><strong>Call</strong></p></td><td colspan="1" rowspan="1"><p>Immediate</p></td><td colspan="1" rowspan="1"><p>Comma separated (arg1, arg2)</p></td><td colspan="1" rowspan="1"><p>When you have individual arguments.</p></td></tr><tr><td colspan="1" rowspan="1"><p><strong>Apply</strong></p></td><td colspan="1" rowspan="1"><p>Immediate</p></td><td colspan="1" rowspan="1"><p>Array ([arg1, arg2])</p></td><td colspan="1" rowspan="1"><p>When arguments are in a list/array.</p></td></tr><tr><td colspan="1" rowspan="1"><p><strong>Bind</strong></p></td><td colspan="1" rowspan="1"><p>Later (Returns a function)</p></td><td colspan="1" rowspan="1"><p>Comma separated</p></td><td colspan="1" rowspan="1"><p>When you need a function to be called later with a specific context.</p></td></tr></tbody></table>
+| **Method** | **Execution** | **Arguments** | **Usage** |
+| --- | --- | --- | --- |
+| **Call** | Immediate | Comma separated (arg1, arg2) | When you have individual arguments. |
+| **Apply** | Immediate | Array (\[arg1, arg2\]) | When arguments are in a list/array. |
+| **Bind** | Later (Returns a function) | Comma separated | When you need a function to be called later with a specific context. |
 
 Mastering these three methods gives you the ability to borrow methods from other objects and write cleaner, more reusable JavaScript code. Happy coding!
